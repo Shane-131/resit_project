@@ -1,0 +1,28 @@
+{
+    "Prediction of Patient Outcomes": {
+        "Logistic_Regression": {
+            "AUC-ROC": 0.8911,
+            "Accuracy": 0.8528,
+            "Recall": 0.5347,
+            "F1": 0.7698
+        },
+        "Random_Forest": {
+            "AUC-ROC": 0.9094,
+            "Accuracy": 0.8738,
+            "Recall": 0.5842,
+            "F1": 0.8035
+        },
+        "SVM": {
+            "AUC-ROC": 0.9151,
+            "Accuracy": 0.8762,
+            "Recall": 0.5941,
+            "F1": 0.808
+        },
+        "XGBoost": {
+            "AUC-ROC": 0.9387,
+            "Accuracy": 0.8879,
+            "Recall": 0.6832,
+            "F1": 0.8351
+        }
+    }
+}
